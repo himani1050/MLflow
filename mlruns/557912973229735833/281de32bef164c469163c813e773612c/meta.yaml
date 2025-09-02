@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/557912973229735833/281de32bef164c469163c813e773612c/artifacts
+end_time: 1756713783918
+entry_point_name: ''
+experiment_id: '557912973229735833'
+lifecycle_stage: active
+run_id: 281de32bef164c469163c813e773612c
+run_name: enchanting-snail-571
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756713769671
+status: 3
+tags: []
+user_id: chaud

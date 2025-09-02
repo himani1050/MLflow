@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/8f470ec08b5c48c0aeb1c39690a307f8/artifacts
+end_time: 1756716953806
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: 8f470ec08b5c48c0aeb1c39690a307f8
+run_name: suave-stag-436
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716953710
+status: 3
+tags: []
+user_id: chaud

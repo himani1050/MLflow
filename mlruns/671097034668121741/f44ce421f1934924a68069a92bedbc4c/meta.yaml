@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/f44ce421f1934924a68069a92bedbc4c/artifacts
+end_time: 1756716953426
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: f44ce421f1934924a68069a92bedbc4c
+run_name: masked-duck-254
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716953316
+status: 3
+tags: []
+user_id: chaud

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/e03bf55387374de09d76461fde59f2b7/artifacts
+end_time: 1756716953016
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: e03bf55387374de09d76461fde59f2b7
+run_name: marvelous-jay-651
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716952929
+status: 3
+tags: []
+user_id: chaud

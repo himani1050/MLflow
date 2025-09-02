@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/models/m-1c5804346bbd4564a0e597189007ff13/artifacts
+creation_timestamp: 1756716953906
+experiment_id: '671097034668121741'
+last_updated_timestamp: 1756716958607
+model_id: m-1c5804346bbd4564a0e597189007ff13
+model_type: null
+name: RandomForest
+source_run_id: cfb7d77396c74c829dd3ee53dcfedc7c
+status: 2
+status_message: null

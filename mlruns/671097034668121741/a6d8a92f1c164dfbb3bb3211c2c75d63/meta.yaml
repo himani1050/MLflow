@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/a6d8a92f1c164dfbb3bb3211c2c75d63/artifacts
+end_time: 1756716953206
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: a6d8a92f1c164dfbb3bb3211c2c75d63
+run_name: ambitious-doe-32
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716953116
+status: 3
+tags: []
+user_id: chaud

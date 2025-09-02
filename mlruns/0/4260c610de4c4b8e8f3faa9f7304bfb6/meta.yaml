@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/4260c610de4c4b8e8f3faa9f7304bfb6/artifacts
+end_time: 1756712978377
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4260c610de4c4b8e8f3faa9f7304bfb6
+run_name: polite-fawn-372
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756712975440
+status: 3
+tags: []
+user_id: chaud

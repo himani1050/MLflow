@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/90af2d90843d4cd29a7fd21705e41fec/artifacts
+end_time: 1756710378300
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 90af2d90843d4cd29a7fd21705e41fec
+run_name: smiling-grouse-366
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756710378168
+status: 3
+tags: []
+user_id: chaud

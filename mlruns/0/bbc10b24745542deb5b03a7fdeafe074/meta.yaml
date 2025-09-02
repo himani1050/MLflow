@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/bbc10b24745542deb5b03a7fdeafe074/artifacts
+end_time: 1756710220361
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bbc10b24745542deb5b03a7fdeafe074
+run_name: bustling-gnat-470
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756710220176
+status: 3
+tags: []
+user_id: chaud

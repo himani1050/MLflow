@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/a2d950301c904043af52a718c4601170/artifacts
+end_time: 1756716654383
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: a2d950301c904043af52a718c4601170
+run_name: monumental-dog-327
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716642424
+status: 3
+tags: []
+user_id: chaud

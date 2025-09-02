@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/e596d508d1ad4be19c59f4e3d4b8aa71/artifacts
+end_time: 1756716607598
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: e596d508d1ad4be19c59f4e3d4b8aa71
+run_name: judicious-cod-294
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716595874
+status: 4
+tags: []
+user_id: chaud

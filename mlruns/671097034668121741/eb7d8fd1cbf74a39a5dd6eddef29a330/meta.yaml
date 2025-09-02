@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/eb7d8fd1cbf74a39a5dd6eddef29a330/artifacts
+end_time: 1756716542518
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: eb7d8fd1cbf74a39a5dd6eddef29a330
+run_name: merciful-tern-216
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716528726
+status: 4
+tags: []
+user_id: chaud

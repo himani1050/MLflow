@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/c7d3bc61d1174091be11f5d132132be3/artifacts
+end_time: 1756710509825
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c7d3bc61d1174091be11f5d132132be3
+run_name: melodic-snake-174
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756710509707
+status: 3
+tags: []
+user_id: chaud

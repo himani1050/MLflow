@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/6bc604bc3a8e44d0811d6c163f00999d/artifacts
+end_time: 1756716953110
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: 6bc604bc3a8e44d0811d6c163f00999d
+run_name: sassy-bass-13
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716953021
+status: 3
+tags: []
+user_id: chaud

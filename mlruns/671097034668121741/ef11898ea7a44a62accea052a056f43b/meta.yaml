@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/ef11898ea7a44a62accea052a056f43b/artifacts
+end_time: 1756716503554
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: ef11898ea7a44a62accea052a056f43b
+run_name: receptive-ram-965
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716496857
+status: 4
+tags: []
+user_id: chaud

@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/557912973229735833/models/m-4dd3b1bb2196446e811ecdd997e02528/artifacts
+creation_timestamp: 1756713978825
+experiment_id: '557912973229735833'
+last_updated_timestamp: 1756713989390
+model_id: m-4dd3b1bb2196446e811ecdd997e02528
+model_type: ''
+name: Randon-forest-model
+source_run_id: 293b01fa7d9e46acb294e30b8b20cd49
+status: 2
+status_message: null

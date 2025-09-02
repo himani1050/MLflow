@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/557912973229735833/6e4dc0eee1ee412e968eb96ae7ad0cb4/artifacts
+end_time: 1756714824200
+entry_point_name: ''
+experiment_id: '557912973229735833'
+lifecycle_stage: active
+run_id: 6e4dc0eee1ee412e968eb96ae7ad0cb4
+run_name: skittish-wasp-487
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756714811899
+status: 3
+tags: []
+user_id: chaud

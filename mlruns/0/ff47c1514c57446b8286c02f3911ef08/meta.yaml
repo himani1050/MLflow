@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/ff47c1514c57446b8286c02f3911ef08/artifacts
+end_time: 1756712667074
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ff47c1514c57446b8286c02f3911ef08
+run_name: adaptable-moth-496
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756712664221
+status: 3
+tags: []
+user_id: chaud

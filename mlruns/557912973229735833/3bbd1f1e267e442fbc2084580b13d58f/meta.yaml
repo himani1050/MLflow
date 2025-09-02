@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/557912973229735833/3bbd1f1e267e442fbc2084580b13d58f/artifacts
+end_time: 1756713214009
+entry_point_name: ''
+experiment_id: '557912973229735833'
+lifecycle_stage: active
+run_id: 3bbd1f1e267e442fbc2084580b13d58f
+run_name: bold-toad-782
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756713213278
+status: 3
+tags: []
+user_id: chaud

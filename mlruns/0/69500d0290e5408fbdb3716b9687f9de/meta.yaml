@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/69500d0290e5408fbdb3716b9687f9de/artifacts
+end_time: 1756712519672
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 69500d0290e5408fbdb3716b9687f9de
+run_name: calm-mouse-47
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756712518691
+status: 4
+tags: []
+user_id: chaud

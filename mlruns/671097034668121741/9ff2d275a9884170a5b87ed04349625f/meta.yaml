@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/chaud/Downloads/mlops/MLflow/mlruns/671097034668121741/9ff2d275a9884170a5b87ed04349625f/artifacts
+end_time: 1756716952836
+entry_point_name: ''
+experiment_id: '671097034668121741'
+lifecycle_stage: active
+run_id: 9ff2d275a9884170a5b87ed04349625f
+run_name: bouncy-gnu-295
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756716952739
+status: 3
+tags: []
+user_id: chaud
